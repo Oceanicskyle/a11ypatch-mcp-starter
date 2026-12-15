@@ -12,7 +12,7 @@ Production **Model Context Protocol (MCP)** servers & Apify Actors built for AI 
 | **Shopify Store Deep Intel** | `com.a11ypatch.scan/shopify-store-intel` | [Apify Store](https://apify.com/oceanic_sky/shopify-store-intel) · [Public Example](https://apify.com/oceanic_sky/shopify-store-intel/examples/shopify-store-intel-task) | Detect 78+ Shopify apps/pixels, OS 2.0 theme stack, pricing/discount/stockout stats, and `% images missing alt-text` via public JSON | \$20 / 1,000 stores |
 | **Agency Website Lead & WCAG 2.2 / EU EAA Enricher** | `com.a11ypatch.scan/agency-lead-wcag-enricher` | [Apify Store](https://apify.com/oceanic_sky/agency-lead-wcag-enricher) · [Public Example](https://apify.com/oceanic_sky/agency-lead-wcag-enricher/examples/agency-lead-wcag-enricher-task) | Agency prospecting: public emails, tech stack, WCAG 2.2 AA & EU EAA defects, overlay widget detection (accessiBe / UserWay / AudioEye / EqualWeb) & pitch signals | \$15 / 1,000 websites |
 
-> **Free single-store Shopify WCAG 2.2 & EU EAA scanner (no login required):** [https://scan.a11ypatch.com](https://scan.a11ypatch.com) · [38-Store Benchmark Study](https://scan.a11ypatch.com/study)
+> **Free single-store Shopify WCAG 2.2 & EU EAA scanner (no login required):** [https://scan.a11ypatch.com](https://scan.a11ypatch.com) · [38-Store Benchmark Study](https://scan.a11ypatch.com/study) · [Shopify App Store (Free Tier)](https://apps.shopify.com/a11ypatch)
 
 ---
 
